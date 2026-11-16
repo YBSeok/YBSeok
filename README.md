@@ -5,7 +5,6 @@
 - Open Source Contribution Academy (Jul 2026 ~ Oct 2026)
 - Goorm Profect Full-Stack Bootcamp (Dec 2025 ~ Mar 2026)
 - University MakeUs Challenge (Mar 2024 ~ Feb 2025)
-- Kwangwoon University (Mar 2020 – Feb 2026)
 
 ### **Tech Stack**
 <div align="left">
