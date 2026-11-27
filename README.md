@@ -26,9 +26,8 @@
 </div>
 
 ### **Interested In**
-- 📊 AI Infrastructure
+- 📊 Infra, DevOps, Cloud
 - 🔀 Distributed System
-- ⚡ Backend Optimizing
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:soberyl4304@gmail.com)
 [![Blog](https://img.shields.io/badge/Blog-000000?style=flat-square&logo=tistory&logoColor=white)](https://soberyl.tistory.com/)
